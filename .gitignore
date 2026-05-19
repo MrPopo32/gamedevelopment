@@ -1,0 +1,12 @@
+# Java build outputs
+*.class
+BasicGameTemplate/bin/
+BasicGameTemplate/build/
+BasicGameTemplate/out/
+
+# Local IDE metadata
+.idea/
+
+# OS metadata
+Thumbs.db
+.DS_Store
