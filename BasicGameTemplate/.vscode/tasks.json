@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Game",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "$sources = Get-ChildItem -Path 'src' -Recurse -Filter *.java | ForEach-Object { $_.FullName }; if (-not $sources) { throw 'No Java source files found under src.' }; New-Item -ItemType Directory -Force -Path 'bin' | Out-Null; $javac = if ($env:JAVA_HOME) { Join-Path $env:JAVA_HOME 'bin\\javac.exe' } else { 'javac' }; & $javac -d 'bin' $sources; exit $LASTEXITCODE"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$javac"
+    }
+  ]
+}

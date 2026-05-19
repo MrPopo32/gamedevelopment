@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Game",
+      "request": "launch",
+      "mainClass": "MainWindow",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Game",
+      "console": "integratedTerminal"
+    }
+  ]
+}
